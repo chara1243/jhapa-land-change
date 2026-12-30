@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jhapa and Mechinagar land change, 2017–2026</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>Where has farmland changed in Jhapa and Mechinagar?</h1>
+  <p>Satellite screening, 2017–2026. “Abandonment candidates” are not yet field validated.</p>
+</header>
+<main>
+  <section id="stats"></section>
+  <section>
+    <h2>Maps</h2>
+    <div class="grid">
+      <figure><a href="images/map1_mechinagar.png"><img src="images/map1_mechinagar.png" alt="Mechinagar map in Earth Engine"></a><figcaption>Mechinagar: cropland change drawn over the NDVI trend layer</figcaption></figure>
+      <figure><a href="images/map2_jhapa.png"><img src="images/map2_jhapa.png" alt="Jhapa map in Earth Engine"></a><figcaption>Jhapa: cropland change (western part not drawn in this capture)</figcaption></figure>
+    </div>
+    <div id="map" hidden></div>
+  </section>
+  <section>
+    <h2>Yearly trends</h2>
+    <label>Study area <select id="area">
+      <option value="Mechinagar_Municipality">Mechinagar Municipality</option>
+      <option value="Mechi_Watershed">Mechi Watershed</option>
+      <option value="Jhapa_District">Jhapa District</option>
+    </select></label>
+    <p class="note">Year-to-year jumps (including falling built-up area) suggest classification noise. Read the long-term direction with caution.</p>
+    <div class="grid" id="annual"></div>
+    <table id="trends"></table>
+  </section>
+  <section><h2>Mechinagar cropland change</h2><div class="grid" id="mech"></div></section>
+  <section><h2>Comparing Jhapa’s 15 local units</h2><p class="note" id="munnote"></p><div class="grid" id="muni"></div></section>
+  <section>
+    <h2>Data</h2>
+    <ul id="downloads"></ul>
+    <p>Sources: Dynamic World, Landsat 8/9, SRTM and CHIRPS v3 via Google Earth Engine. <a href="gee/jhapa_abandonment_app.js">Earth Engine script</a></p>
+  </section>
+</main>
+<footer>Charan Bhattarai, <a href="https://github.com/chara1243">github.com/chara1243</a></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
