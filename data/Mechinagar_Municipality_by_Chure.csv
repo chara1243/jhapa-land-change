@@ -1,0 +1,3 @@
+system:index,abandoned_ha,baseline_cropland_ha,factor,rate_pct,zone,.geo
+0,246.02276015627393,3691.605020208022,Chure,6.664384700138114,Outside Chure,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,148.9815419401998,1307.4760339601748,Chure,11.394590651803696,Inside Chure,"{""type"":""MultiPoint"",""coordinates"":[]}"

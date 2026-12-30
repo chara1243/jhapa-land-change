@@ -1,0 +1,5 @@
+system:index,abandoned_ha,baseline_cropland_ha,factor,rate_pct,zone,.geo
+0,298.1984421793617,4086.8427171258695,Slope,7.29654804012311,<3°,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,92.78087356758864,894.2548060148337,Slope,10.375216654530298,3-8°,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,3.9280129770076977,17.478858064706838,Slope,22.472938234672828,8-15°,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.09697337251551011,0.5046729627900965,Slope,19.215091686186337,>15°,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,5 @@
+system:index,abandoned_ha,baseline_cropland_ha,factor,rate_pct,zone,.geo
+0,62.641908724484935,545.2418269233971,Distance to Mechi river,11.48883039255272,<250 m,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,67.4060208200492,1132.615174189669,Distance to Mechi river,5.951361270457544,250-500 m,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,108.63975976938288,1766.3005393698036,Distance to Mechi river,6.150695045824101,500-1000 m,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,156.31661278255692,1554.9235136853717,Distance to Mechi river,10.053009772298454,>1000 m,"{""type"":""MultiPoint"",""coordinates"":[]}"

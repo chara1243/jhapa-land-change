@@ -1,0 +1,8 @@
+system:index,area_ha,class,.geo
+0,3469.101273628627,Stable cropland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,395.0043020964733,Abandonment candidate,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,358.3315035622987,Converted to built-up,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,10.875828014993104,Converted to water/bare,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,722.1950238710158,Intermittent cropping,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,377.7766187968654,New cropland,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,43.57312299479167,Cropland to possible tea,"{""type"":""MultiPoint"",""coordinates"":[]}"
